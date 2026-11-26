@@ -1,0 +1,10 @@
+[
+  {"name": "山药枸杞粥", "efficacy": "健脾养胃、补肾益精", "ingredients": "山药100克、大米80克、枸杞10克", "method": "山药去皮切小块，和大米一起加水煮成粥，出锅前放枸杞再煮五分钟即可。", "imageUrl": "https://raw.githubusercontent.com/wuxushi/herbacademy-data/main/images/shan_yao_zhou.jpg"},
+  {"name": "莲子百合银耳羹", "efficacy": "润肺止咳、清心安神", "ingredients": "银耳半朵、莲子20克、百合10克、冰糖适量", "method": "银耳泡发撕小朵，和莲子加水炖四十分钟，放百合和冰糖再炖十分钟即可。", "imageUrl": "https://raw.githubusercontent.com/wuxushi/herbacademy-data/main/images/yin_er_geng.jpg"},
+  {"name": "红枣桂圆茶", "efficacy": "补气养血、安神助眠", "ingredients": "红枣6颗、桂圆肉10克、红糖适量", "method": "红枣去核，和桂圆肉一起加水煮十五分钟，加红糖调味，睡前不宜多喝。", "imageUrl": "https://raw.githubusercontent.com/wuxushi/herbacademy-data/main/images/hong_zao_cha.jpg"},
+  {"name": "菊花决明子茶", "efficacy": "清肝明目、缓解眼疲劳", "ingredients": "菊花5朵、决明子10克", "method": "决明子小火炒至微香，和菊花一起用开水冲泡，焖五分钟后饮用。", "imageUrl": "https://raw.githubusercontent.com/wuxushi/herbacademy-data/main/images/ju_hua_cha.jpg"},
+  {"name": "当归生姜羊肉汤", "efficacy": "温中补虚、养血散寒", "ingredients": "羊肉300克、当归10克、生姜30克", "method": "羊肉焯水后和当归、生姜一起炖一个半小时，加盐调味，适合冬天手脚冰凉的人。", "imageUrl": "https://raw.githubusercontent.com/wuxushi/herbacademy-data/main/images/yang_rou_tang.jpg"},
+  {"name": "薏米红豆汤", "efficacy": "祛湿消肿、健脾利水", "ingredients": "薏米50克、红豆50克", "method": "薏米和红豆提前浸泡两小时，加水煮一小时至软烂，不加糖效果更好。", "imageUrl": "https://raw.githubusercontent.com/wuxushi/herbacademy-data/main/images/hong_dou_tang.jpg"},
+  {"name": "陈皮山楂茶", "efficacy": "消食化积、开胃理气", "ingredients": "陈皮5克、山楂10克", "method": "山楂和陈皮加水煮十分钟，饭后饮用，胃酸多的人少喝。", "imageUrl": "https://raw.githubusercontent.com/wuxushi/herbacademy-data/main/images/shan_zha_cha.jpg"},
+  {"name": "黄芪炖鸡汤", "efficacy": "补气固表、增强体质", "ingredients": "土鸡半只、黄芪20克、红枣5颗", "method": "鸡块焯水，和黄芪、红枣一起炖两小时，出锅前加盐，一周喝一次即可。", "imageUrl": "https://raw.githubusercontent.com/wuxushi/herbacademy-data/main/images/ji_tang.jpg"}
+]
